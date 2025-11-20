@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!--hoja de estilos css-->
+  <title>Demo Unidades CSS</title>
+ 
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="./demo.html">Demo</a> </li>
+        <li><a href="./jerarquia.html">Jerarquía</a> </li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main>
+    <section>
+      <h2>Menú</h2>   
+      <ul>
+        <li><a href="#px">Pixeles</a></li>
+        <li><a href="#rem">Usando rem</a></li>
+        <li><a href="#em">Usando em</a> </li>
+        <li><a href="#percent">Percent</a> </li>
+        <li><a href="#v">vw</a></li>
+      </ul>
+
+    </section>    
+
+    <section id="px">
+      <h1>Comparación Visual de Unidades CSS</h1>
+      <h2>1. Usando <code>px</code></h2>
+      <article class="px-example">
+        Texto con 20px de tamaño y ancho fijo de 300px.
+      </article>
+    </section>
+
+    <section id="rem">
+      <h2>2. Usando <code>rem</code></h2>
+      <article class="rem-example">
+        Texto con 1.25rem (~20px si base es 16px) y ancho relativo.
+      </article>
+    </section>
+
+    <section id="em">
+      <h2>3. Usando <code>em</code></h2>
+      <article class="em-example">
+        Texto con 1.25em relativo al padre y ancho proporcional.
+      </article>
+    </section>
+
+    <section id="percent">
+      <h2>4. Usando <code>%</code></h2>
+      <article class="percent-example">
+        Texto con 120% y ancho al 80% del contenedor.
+      </article>
+    </section>
+
+    <section id="v">
+      <h2>5. Usando <code>vw</code></h2>
+      <article class="vw-example">
+        Texto con tamaño y ancho relativo al viewport.
+      </article>
+    </section>
+  </main>
+  
+  <footer>Esto es un footer</footer>
+
+</body>
+</html>

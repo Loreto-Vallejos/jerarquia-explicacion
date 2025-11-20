@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--hoja de estilos css-->
+  <title>Ejemplo de especifidad css</title>
+ 
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="../../../../../demo.html">Demo</a> </li>
+        <li><a href="../../../../../jerarquia.html">Jerarquía</a> </li>
+      </ul>
+    </nav>
+
+  </header>
+  
+  <main>
+    
+      <section>
+        <h2>Menú</h2>
+          <ul>
+            <li><a href="#psimple">Tipo (p)</a></li>
+            <li><a href="#clase">Clase</a></li>
+            <li><a href="#id">ID vs Clase</a></li>
+            <li><a href="#inline">Estilo en línea</a></li>
+            <li><a href="#important">Texto Importante</a></li>
+          </ul>
+
+      <h1>Jerarquía de Selectores CSS</h1>
+
+      <p id="psimple">Este párrafo tiene solo el selector de tipo (<code>p</code>). Se verá en gris.</p>
+
+      <p id="clase" class="texto">Este párrafo usa una clase (<code>.texto</code>). Se verá en verde.</p>
+
+      <p id="id" id="mensaje" class="texto">Este usa ID (<code>#mensaje</code>) + clase. Se verá en azul porque el ID tiene mayor peso.</p>
+
+      <p id="inline" class="orange">Este tiene estilo en línea. Se verá en naranja, ignorando los estilos anteriores.</p>
+
+      <p id="important" class="texto texto-importante orange">Este tiene clase + <code>!important</code>. Se verá en rojo porque <code>!important</code> gana.</p>
+    </section>  
+  </main>
+  
+  <footer>Esto es un footer</footer>
+
+</body>
+</html>

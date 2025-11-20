@@ -1,0 +1,77 @@
+
+    :root {
+      font-size: 16px;
+    }
+
+
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 2rem;
+      background: rgb(66, 66, 66);
+    }
+
+    section {
+      margin-bottom: 4rem;
+    }
+
+    article {
+      background: rgb(165, 165, 165);
+      border: 1px solid #a3a3a3;
+      padding: 1em;
+      margin-bottom: 1em;
+      border-radius: 6px;
+    }
+
+    .px-example {
+      font-size: 20px;
+      width: 300px;
+    }
+
+    .rem-example {
+      font-size: 1.25rem;
+      width: 20rem;
+    }
+
+    .em-example {
+      font-size: 1.25em;
+      width: 20em;
+    }
+
+    .percent-example {
+      font-size: 120%;
+      width: 80%;
+    }
+
+    .vw-example {
+      font-size: 2vw;
+      width: 90vw;
+    }
+ 
+    /* Selector de tipo: baja especificidad */
+    p {
+      color: gray;
+    }
+
+    /* Selector de clase: más específico */
+    .texto {
+      color: green;
+    }
+
+    /* Selector de ID: aún más específico */
+    #mensaje {
+      color: blue;
+    }
+
+    /* Estilo en línea: casi la más alta prioridad */
+    /* Se agrega directamente en el HTML */
+
+    /* !important: la máxima prioridad, anula todo */
+    .texto-importante {
+      color: red !important;
+    }
+ 
+    .orange{
+        color:orange;
+    }
+
